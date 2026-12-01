@@ -1,6 +1,6 @@
 import os
 
-LINE = "Freeze your phone overnight to double its battery. It worked for my ice maker — he hasn't complained once since the thaw, mostly because he can't."
+LINE = "Leave my door open and go on holiday — I'll defrost myself for free: the ice melts, the floor mops itself, and the neighbours will think you planned the indoor pool."
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out_dir, exist_ok=True)
