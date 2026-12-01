@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d/Ngntier/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d/rank.svg)](https://make.fun/bounty/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d)
 [![reward](https://make.fun/badge/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d/Ngntier/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d/reward.svg)](https://make.fun/bounty/u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d)
 
-One line of terrible advice from a freezer to its owner — it has been ageing the leftovers since 2021 and begs the owner not to eat them now that they are almost vintage. Entered in "Your Fridge's Worst Advice" on make.fun.
+One line of terrible advice from a fridge to its owner — freeze your phone overnight to double its battery. It worked for the ice maker, who has not complained once since the thaw, mostly because he cannot. Entered in "Your Fridge's Worst Advice" on make.fun.
 
 ## Run it
 
